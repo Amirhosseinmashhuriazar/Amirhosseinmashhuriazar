@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Amirhossein 👋
 
-<!--
-**Amirhosseinmashhuriazar/Amirhosseinmashhuriazar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD Researcher at the **University of Waterloo** (Multi-Scale Additive Manufacturing Lab).
+I work on **laser directed energy deposition (L-DED)**, welding metallurgy and high-temperature alloys,
+and I build Python tools for materials engineering.
 
-Here are some ideas to get you started:
+## 🔥 Try my app
+**[Moving Heat Source Calculator](https://rosenthal-melt-pool.streamlit.app)**:
+an interactive web app for laser, electron-beam and arc processes.
+- Rosenthal and Eagar–Tsai models with Gaussian and top-hat beams
+- Process presets (L-DED, LPBF, EBM, welding) and material feed energy balance
+- Scan strategy builder with a video of the temperature field
+- Temperature history and cooling rate at any point, HAZ cross-section and process map
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔗 Connect
+[LinkedIn](https://www.linkedin.com/in/amirhossein-mashhuriazar/)
