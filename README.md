@@ -6,9 +6,9 @@ and I build Python tools for materials engineering.
 
 ## 🔥 Try my apps
 
-**[Moving Heat Source Calculator](https://rosenthal-melt-pool.streamlit.app)**:
+**[Moving Heat Source Calculator](https://rosenthal-melt-pool.streamlit.app)**
 
-**[EBSD Map Studio](https://ebsd-map-studio.streamlit.app)**:
+**[EBSD Map Studio](https://ebsd-map-studio.streamlit.app)**
 
 ## 🔗 Connect
 [LinkedIn](https://www.linkedin.com/in/amirhossein-mashhuriazar/)
